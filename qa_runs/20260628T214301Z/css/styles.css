@@ -1,0 +1,8 @@
+:root {
+  --qa-accent: #2563eb;
+}
+
+.qa-status {
+  color: var(--qa-accent);
+  font-weight: 600;
+}
