@@ -9,3 +9,5 @@ export function workflowItems(items) {
 export function summarizeRemote(name, branch) {
   return `${name}/${branch}`;
 }
+
+export const qaRunMode = "rebase-topic";
