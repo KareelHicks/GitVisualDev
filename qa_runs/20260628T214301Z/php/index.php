@@ -6,3 +6,8 @@ function qa_status(string $status): string
 }
 
 echo qa_status("seeded");
+
+function qa_branch_name(): string
+{
+    return "branch-create-delete";
+}
