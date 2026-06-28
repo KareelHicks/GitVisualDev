@@ -6,3 +6,5 @@ CREATE TABLE qa_events (
 
 INSERT INTO qa_events (event_name, status)
 VALUES ('seed', 'complete');
+
+ALTER TABLE qa_events ADD COLUMN run_id TEXT;
