@@ -6,3 +6,7 @@
   color: var(--qa-accent);
   font-weight: 600;
 }
+
+.qa-status--running {
+  border-left: 3px solid var(--qa-accent);
+}
