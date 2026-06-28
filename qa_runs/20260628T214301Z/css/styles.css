@@ -10,3 +10,7 @@
 .qa-status--running {
   border-left: 3px solid var(--qa-accent);
 }
+
+.qa-status--mainline {
+  background: #ecfeff;
+}
