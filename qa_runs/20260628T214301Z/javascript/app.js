@@ -5,3 +5,7 @@ export function renderStatus(status) {
 export function workflowItems(items) {
   return items.map((item) => ({ ...item, visible: true }));
 }
+
+export function summarizeRemote(name, branch) {
+  return `${name}/${branch}`;
+}
