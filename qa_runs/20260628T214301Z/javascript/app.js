@@ -11,3 +11,5 @@ export function summarizeRemote(name, branch) {
 }
 
 export const qaRunMode = "rebase-topic";
+
+export const stashApplied = true;
