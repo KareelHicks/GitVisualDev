@@ -8,6 +8,6 @@ public final class WorkflowStatus {
     }
 
     public String label() {
-        return "workflow:left:" + name;
+        return "workflow:resolved:left+right:" + name;
     }
 }
